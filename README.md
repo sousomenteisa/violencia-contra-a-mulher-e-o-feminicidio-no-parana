@@ -24,7 +24,7 @@ Este projeto tem como propósito reunir, organizar e analisar dados oficiais sob
 
 ## 2. Objetivos
 
-Este projeto tem como objetivo central a transformação de dados públicos em conhecimento, ampliando a compreensão sobre o cenário da violência contra a mulher no Paraná e contribuindo para a identificação de oportunidades de prevenção e enfrentamento do problema, inicialmente no âmbito estadual.
+A iniciativa tem como objetivo central a transformação de dados públicos em conhecimento, ampliando a compreensão sobre o cenário da violência contra a mulher no Paraná e contribuindo para a identificação de oportunidades de prevenção e enfrentamento do problema, inicialmente no âmbito estadual.
 
 3. Fontes de dados
 
