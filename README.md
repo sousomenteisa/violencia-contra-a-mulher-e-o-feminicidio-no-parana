@@ -27,7 +27,7 @@ contra a mulher e fornecendo subsídios para discussões sobre prevenção, enfr
 relatórios analíticos, visualizações de dados e uma apresentação com os principais resultados e insights identificados ao longo da investigação. Adicionalmente, poderá ser
 elaborado um painel interativo (dashboard), considerando o tempo disponível e a organização das bases de dados. 
 
-O Tema: Rompendo o Silêncio por Meio dos Dados: Análise exploratória da violência contra a mulher e do feminicídio no Paraná.
+Rompendo o Silêncio por Meio dos Dados: Uma Análise Estratégica da Violência contra a Mulher e Feminicídio no Paraná
 
 
 Compreendendo o problema:
