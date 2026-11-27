@@ -20,15 +20,49 @@ Análise de dados sobre a violência contra a mulher e o feminicídio no Paraná
 
 ## 1. Sobre o Projeto
 
-Este projeto tem como propósito reunir, organizar e analisar dados oficiais sobre a violência contra a mulher e o feminicídio no estado do Paraná, buscando compreender a dimensão do problema e identificar padrões, tendências e variações nos registros ao longo do tempo, bem como diferenças entre os municípios, conforme a disponibilidade das informações. A partir da análise dos dados, pretende-se tornar as informações públicas mais acessíveis e compreensíveis, contribuindo para a conscientização sobre a violência contra a mulher e fornecendo subsídios para discussões sobre prevenção, enfrentamento e formulação de políticas públicas. Para apresentar os resultados, serão desenvolvidos relatórios analíticos, visualizações de dados e uma apresentação com os principais resultados e insights identificados ao longo da investigação. Adicionalmente, poderá ser elaborado um painel interativo (dashboard), considerando o tempo disponível e a organização das bases de dados. 
+Este projeto tem como propósito reunir, organizar e analisar dados oficiais sobre a violência contra a mulher e o feminicídio no estado do Paraná, buscando compreender a
+dimensão do problema e identificar padrões, tendências e variações nos registros ao longo do tempo, bem como diferenças entre os municípios, conforme a disponibilidade das
+informações. A partir da análise dos dados, pretende-se tornar as informações públicas mais acessíveis e compreensíveis, contribuindo para a conscientização sobre a violência
+contra a mulher e fornecendo subsídios para discussões sobre prevenção, enfrentamento e formulação de políticas públicas. Para apresentar os resultados, serão desenvolvidos
+relatórios analíticos, visualizações de dados e uma apresentação com os principais resultados e insights identificados ao longo da investigação. Adicionalmente, poderá ser
+elaborado um painel interativo (dashboard), considerando o tempo disponível e a organização das bases de dados. 
 
 O Tema: Rompendo o Silêncio por Meio dos Dados: Análise exploratória da violência contra a mulher e do feminicídio no Paraná.
 
 
+Compreendendo o problema:
+
+1. Qual problema queremos investigar?
+2. O que é Violência Doméstica?
+3. O que é Feminicidio?
+4. O que é a Lei Maria da Penha e sobre o que ela dispõe?
+5. Qual o grau de percepção da sociedade e da mulher em relação ao seus direitos?
+6. Qual é o objetivo da análise?
+7. Quem utilizará os resultados?
+8. Quais são as fontes de dados disponíveis?
+9. Quais perguntas queremos responder?
+10. Quais indicadores serão necessários?
+11. Qual é o período analisado?
+12. Qual o contexto da Violência Doméstica e do Feminicídio no Paraná?
+13. Qual o contexto das Mulheres no Estado?
+15. Qual a evolução das ocorrências ao longo dos anos?
+16. Qual a sazonalidade das denúncias?
+17. Quais os municípios com maior incidência?
+18. Qual o contexto desses municípios? 
+19. Qual o perfil da vítima?
+20. Qual o perfil do agressor?
+22. Quais os pontos de maior incidência?
+23. Quais os principais tipos de violência praticados?
+24. Quais as formas de agressão mais comuns?
+25. Existe coorrelação entre as incidências e o fluxo de academias e escolas de defesa pessoal e artes marciais?
+26. Quais os principais insights?
+27. Qual a probabilidade de acontecer com uma de nós?
+28. Como combater?
 
 ## 2. Objetivos
 
-A iniciativa tem como objetivo central a transformação de dados públicos em conhecimento, ampliando a compreensão sobre o cenário da violência contra a mulher no Paraná e contribuindo para a identificação de oportunidades de prevenção e enfrentamento do problema, inicialmente no âmbito estadual.
+A iniciativa tem como objetivo central a transformação de dados públicos em conhecimento, ampliando a compreensão sobre o cenário da violência contra a mulher no Paraná
+contribuindo para a identificação de oportunidades de prevenção e enfrentamento do problema, inicialmente no âmbito estadual.
 
 3. Fontes de dados
 
