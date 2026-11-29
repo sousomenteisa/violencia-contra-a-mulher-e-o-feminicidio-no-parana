@@ -29,22 +29,26 @@ elaborado um painel interativo (dashboard), considerando o tempo disponível e a
 
 Rompendo o Silêncio por Meio dos Dados: Uma Análise Estratégica da Violência contra a Mulher e Feminicídio no Paraná
 
+## 2. O problema
+
+A violência contra a mulher e o Feminicidio se trata de um problema que assombra a sociedade brasileira, 
 
 Compreendendo o problema:
 
 1. Qual problema queremos investigar?
-2. O que é Violência Doméstica?
-3. O que é Feminicidio?
-4. O que é a Lei Maria da Penha e sobre o que ela dispõe?
-5. Qual o grau de percepção da sociedade e da mulher em relação ao seus direitos?
-6. Qual é o objetivo da análise?
-7. Quem utilizará os resultados?
-8. Quais são as fontes de dados disponíveis?
-9. Quais perguntas queremos responder?
-10. Quais indicadores serão necessários?
-11. Qual é o período analisado?
-12. Qual o contexto da Violência Doméstica e do Feminicídio no Paraná?
-13. Qual o contexto das Mulheres no Estado?
+   
+3. O que é Violência Doméstica?
+4. O que é Feminicidio?
+5. O que é a Lei Maria da Penha e sobre o que ela dispõe?
+6. Qual o grau de percepção da sociedade e da mulher em relação ao seus direitos?
+7. Qual é o objetivo da análise?
+8. Quem utilizará os resultados?
+9. Quais são as fontes de dados disponíveis?
+10. Quais perguntas queremos responder?
+11. Quais indicadores serão necessários?
+12. Qual é o período analisado?
+13. Qual o contexto da Violência Doméstica e do Feminicídio no Paraná?
+14. Qual o contexto das Mulheres no Estado?
 15. Qual a evolução das ocorrências ao longo dos anos?
 16. Qual a sazonalidade das denúncias?
 17. Quais os municípios com maior incidência?
@@ -64,9 +68,11 @@ Compreendendo o problema:
 A iniciativa tem como objetivo central a transformação de dados públicos em conhecimento, ampliando a compreensão sobre o cenário da violência contra a mulher no Paraná
 contribuindo para a identificação de oportunidades de prevenção e enfrentamento do problema, inicialmente no âmbito estadual.
 
-3. Fontes de dados
+## 3. Hipóteses
 
-
+Hipótese 1: O número de notificações de violência contra a mulher apresenta variações significativas ao longo dos anos analisados no Estado do Paraná.
+Hipótese 2: Em locais mais pobres e com menor escolaridade, ocorrem mais casos de feminicídio e existem maiores barreiras para essas mulheres, o que acaba ocasionando uma dificuldade no registro de denúncias.
+Hipótese 3: Os casos de feminicídio não acontecem de forma igual em todos os lugares; eles se concentram em regiões específicas que podem ser mapeadas.
 
 
 4. Metodologia
@@ -88,6 +94,7 @@ contribuindo para a identificação de oportunidades de prevenção e enfrentame
 8. Como executar o projeto
 
 
+3. Fontes de dados
 
 9. Autoria e créditos
 
