@@ -48,13 +48,19 @@ Compreendendo o problema:
 11. Quais indicadores serão necessários?
 12. Qual é o período analisado?
 13. Qual o contexto da Violência Doméstica e do Feminicídio no Paraná?
-14. Qual o contexto das Mulheres no Estado?
-15. Qual a evolução das ocorrências ao longo dos anos?
-16. Qual a sazonalidade das denúncias?
-17. Quais os municípios com maior incidência?
-18. Qual o contexto desses municípios? 
-19. Qual o perfil da vítima?
-20. Qual o perfil do agressor?
+    Análise Demográfica
+    Fluxo de Notificações por Municipio
+    Contexo social
+    Contexto educacional
+    Contexto econômico
+    
+15. Qual o contexto das Mulheres no Estado?
+16. Qual a evolução das ocorrências ao longo dos anos?
+17. Qual a sazonalidade das denúncias?
+18. Quais os municípios com maior incidência?
+19. Qual o contexto desses municípios? 
+20. Qual o perfil da vítima?
+21. Qual o perfil do agressor?
 22. Quais os pontos de maior incidência?
 23. Quais os principais tipos de violência praticados?
 24. Quais as formas de agressão mais comuns?
