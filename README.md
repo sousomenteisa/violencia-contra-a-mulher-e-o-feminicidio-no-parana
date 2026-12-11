@@ -1,6 +1,6 @@
 # Violência contra a mulher no Paraná — SINAN 2021–2025
 
-Análise epidemiológica e territorial das notificações de **violência interpessoal contra mulheres** no Paraná. As bases são o SINAN (2021–2025) e o Censo Demográfico 2022, e o produto final serve a uma apresentação executiva de 6 minutos.
+Análise epidemiológica e territorial das notificações de **violência interpessoal contra mulheres** no Paraná. As bases são o SINAN (2021–2025) e o Censo Demográfico 2022.
 
 > **Como ler os dados:** notificação não é vítima única nem incidência real. Os números refletem também o acesso aos serviços e a capacidade de notificar de cada município. Os dados de 2025 são preliminares.
 
